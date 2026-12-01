@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/anaskrikecholaya/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:KrikechOlayaAnas@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.youtube.com/@kyatto6453"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://kyattox.com"><img src="https://img.shields.io/badge/kyattox.com-111827?style=flat-square&logo=googlechrome&logoColor=38BDF8" alt="Web"></a>
   <img src="https://komarev.com/ghpvc/?username=KimchiRevoltoso&style=flat-square&color=38BDF8&label=visitas" alt="Visitas al perfil">
 </p>
@@ -13,7 +14,7 @@
 
 ### 👋 Sobre mí
 
-Me gusta que las webs entren por los ojos. Estudio **2º de Desarrollo de Aplicaciones Web** en el IES Rey Fernando VI, y donde más disfruto es en el **frontend**: maquetar, cuidar los detalles y hacer que la página reaccione cuando la usas. Además diseño con **Photoshop e Illustrator** y edito vídeo con **Vegas y After Effects**, así que muchas veces el diseño también lo hago yo.
+Me gusta que las webs entren por los ojos. Estudio **2º de Desarrollo de Aplicaciones Web** en el IES Rey Fernando VI, y donde más disfruto es en el **frontend**: maquetar, cuidar los detalles y hacer que la página reaccione cuando la usas. Además diseño con **Photoshop e Illustrator** y edito vídeo con **Vegas y After Effects** (lo pongo en práctica en mi [canal de anime en YouTube](https://www.youtube.com/playlist?list=PLHoCwEFJn7SU)), así que muchas veces el diseño también lo hago yo.
 
 Eso sí, una web bonita también tiene que funcionar por dentro, así que el **backend** no lo dejo de lado: trabajo con **PHP** (CodeIgniter y RedBeanPHP), **Java** y bases de datos como **PostgreSQL**.
 
