@@ -1,0 +1,36 @@
+# Guárdalo en tu repo de perfil como: .github/workflows/arcade.yml
+# Convierte tu cuadrícula de contribuciones en un minijuego animado
+# (Pac-Man, Breakout, Galaga...) y lo publica en la rama "output".
+
+name: Generar minijuego de contribuciones
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # todos los días a medianoche (UTC)
+  workflow_dispatch:       # botón para lanzarlo a mano desde la pestaña Actions
+  push:
+    branches:
+      - main
+
+jobs:
+  generar:
+    permissions:
+      contents: write      # necesario para escribir en la rama "output"
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Crear los SVG del juego
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          # Juegos a generar, separados por comas:
+          # pacman, breakout, galaga, puzzle-bobble, bomberman, minesweeper, snake, tetris
+          games: "minesweeper"
+
+      - name: Publicarlos en la rama output
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
