@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 290" width="1280" height="290" role="img" aria-label="Sobre mí: vivo en Mejorada del Campo (Madrid), estudio 2º de DAW en el IES Rey Fernando VI, hablo español nativo e inglés B2, me gusta el frontend y el diseño UI, entreno jiu-jitsu brasileño y me encantan los gatos.">
+  <style>
+    .tile  { fill: #1e293b; stroke: #334155; stroke-width: 1.5; }
+    .ring  { fill: #0f172a; stroke-width: 2; }
+    .emoji { font: 26px 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif; }
+    .label { font: 500 14px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #64748b; }
+    .value { font: 700 21px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #f1f5f9; }
+    .detail{ font: 400 15px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #94a3b8; }
+    .glow  { animation: glow 3s ease-in-out infinite; }
+    @keyframes glow { 0%,100% { stroke-opacity: .35; } 50% { stroke-opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .glow { animation: none; } }
+  </style>
+
+  <!-- fila 1 -->
+  <g transform="translate(40,20)">
+    <rect class="tile" width="388" height="116" rx="14"/>
+    <circle class="ring" cx="52" cy="58" r="28" stroke="#38BDF8"/>
+    <text class="emoji" x="52" y="67" text-anchor="middle">📍</text>
+    <text class="label" x="98" y="38">Dónde vivo</text>
+    <text class="value" x="98" y="66">Mejorada del Campo</text>
+    <text class="detail" x="98" y="90">Madrid, España</text>
+  </g>
+  <g transform="translate(446,20)">
+    <rect class="tile" width="388" height="116" rx="14"/>
+    <circle class="ring" cx="52" cy="58" r="28" stroke="#818CF8"/>
+    <text class="emoji" x="52" y="67" text-anchor="middle">🎓</text>
+    <text class="label" x="98" y="38">Qué estudio</text>
+    <text class="value" x="98" y="66">2º de DAW</text>
+    <text class="detail" x="98" y="90">Desarrollo de Aplicaciones Web</text>
+  </g>
+  <g transform="translate(852,20)">
+    <rect class="tile" width="388" height="116" rx="14"/>
+    <circle class="ring" cx="52" cy="58" r="28" stroke="#34d399"/>
+    <text class="emoji" x="52" y="67" text-anchor="middle">🗣️</text>
+    <text class="label" x="98" y="38">Idiomas</text>
+    <text class="value" x="98" y="66">Español nativo</text>
+    <text class="detail" x="98" y="90">Inglés B2 · TOEIC</text>
+  </g>
+
+  <!-- fila 2 -->
+  <g transform="translate(40,154)">
+    <rect class="tile glow" width="388" height="116" rx="14" stroke="#38BDF8"/>
+    <circle class="ring" cx="52" cy="58" r="28" stroke="#38BDF8"/>
+    <text class="emoji" x="52" y="67" text-anchor="middle">🎨</text>
+    <text class="label" x="98" y="38">Lo que más me gusta</text>
+    <text class="value" x="98" y="66">Frontend y diseño UI</text>
+    <text class="detail" x="98" y="90">Maquetar y dar vida a webs</text>
+  </g>
+  <g transform="translate(446,154)">
+    <rect class="tile" width="388" height="116" rx="14"/>
+    <circle class="ring" cx="52" cy="58" r="28" stroke="#f87171"/>
+    <text class="emoji" x="52" y="67" text-anchor="middle">🥋</text>
+    <text class="label" x="98" y="38">Fuera del código</text>
+    <text class="value" x="98" y="66">Jiu-jitsu brasileño</text>
+    <text class="detail" x="98" y="90">BJJ · Playjitsu</text>
+  </g>
+  <g transform="translate(852,154)">
+    <rect class="tile" width="388" height="116" rx="14"/>
+    <circle class="ring" cx="52" cy="58" r="28" stroke="#facc15"/>
+    <text class="emoji" x="52" y="67" text-anchor="middle">🐈</text>
+    <text class="label" x="98" y="38">Mi debilidad</text>
+    <text class="value" x="98" y="66">Los gatos</text>
+    <text class="detail" x="98" y="90">y los animales en general</text>
+  </g>
+</svg>
